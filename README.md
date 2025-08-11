@@ -1,2 +1,6 @@
-# production-repo
-Production Repository
+# Production Repository
+This repository is managed by Terraform.
+
+## Related Repositories
+- Development: [development-repo](https://github.com/AlbertoLacambra/development-repo)
+
